@@ -1,0 +1,22 @@
+{
+  "name": "genkiplay-prototypes",
+  "version": "1.0.0",
+  "description": "GenkiPlay desk break prototypes for GitHub Pages",
+  "main": "server.cjs",
+  "scripts": {
+    "test": "node --check server.cjs && node --check docs/art.js && node --check docs/camera.js && node --check docs/main.js && node --check docs/qrcode.js",
+    "start": "node server.cjs",
+    "vendor": "cp node_modules/qrcode-generator/dist/qrcode.js docs/qrcode.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "@fontsource-variable/fredoka": "^6.0.0",
+    "@fontsource/lilita-one": "^5.3.1",
+    "qrcode-generator": "^2.0.4"
+  },
+  "private": true
+}
