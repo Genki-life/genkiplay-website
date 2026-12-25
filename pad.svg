@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 265">
+<defs>
+<path id="body" d="M157 64Q210 73 263 64C307 46 338 75 352 137L365 197C375 246 326 262 299 227L268 189Q210 183 152 189L121 227C94 262 45 246 55 197L68 137C82 75 113 46 157 64Z"/>
+<path id="star" d="M0-23Q3-3 20 0Q3 3 0 23Q-3 3-20 0Q-3-3 0-23Z"/>
+</defs>
+<g stroke="#182451" stroke-linejoin="round" stroke-linecap="round" stroke-width="8">
+<path fill="#ff7783" d="M98 82V64Q98 46 119 46H147Q160 46 160 73M260 73Q260 46 273 46H301Q322 46 322 64V82"/>
+<use href="#body" fill="#ed9146" y="11"/>
+<use href="#body" fill="#ffcf48"/>
+<path d="M89 121Q102 76 139 80M156 84L172 86" stroke="#fff4aa" fill="none"/>
+<path fill="#535b9c" d="M116 105h21v23h23v21h-23v23h-21v-23H93v-21h23Z" stroke-width="6"/>
+<circle cx="284" cy="147" r="16" fill="#ff6786" stroke-width="6"/>
+<circle cx="316" cy="117" r="16" fill="#70edce" stroke-width="6"/>
+<path d="M190 119v10M230 119v10M201 142q9 10 18 0" fill="none" stroke-width="7"/>
+<path d="M176 141h9m50 0h9" stroke="#fa8677"/>
+<path d="M198 35l-7-17m30 16 10-20" fill="none"/>
+<g stroke-width="5" fill="#fffdf5"><use href="#star" x="44" y="69"/><use href="#star" x="388" y="150"/><use href="#star" transform="translate(359 37) scale(.65)"/></g>
+</g></svg>
